@@ -1,6 +1,9 @@
-https://github.com/LordH3lmchen/archlinux-mining-guide/blob/master/archlinux-ethereum-gpu-mining-with-amdgpu-eng.md
-
-
-pacman -S ethminer opencl-amd
-
-ethminer -G -F http://eth-eu1.nanopool.org:9999/0x1966cEd6163894327c708e12F5B8D3E4d5428cc5/miner1
+BTC	1EQFLdp139M1HzFVUJCSK9N9yMJDuZneSm	        Binance
+		
+ETH	0x1966ced6163894327c708e12f5b8d3e4d5428cc5	Binance
+		
+DASH	XpBPGpvgCsEDG9saBSkTn7TvazBPuZZCFd	        Binance
+		
+DOGE	DJgHmtYCFywqcMCAWCeJLaiDr7uLkeUdMw	        HitBTC	
+		
+LTC	LMWd8uCFv19L23YmG1wiCiM1oVGKjTsViy	        HitBTC
