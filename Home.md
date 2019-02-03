@@ -1,3 +1,10 @@
+https://payeer.com/06163247
+https://www.bestchange.ru/?p=536283
+http://www.moneymaker.team/index.php?referral/p86416473.7205/
+https://hiveos.farm?ref=6058
+https://www.binance.com/?ref=25378031
+https://hitbtc.com/?ref_id=5a80321092a83
+
 **BTC** bc1qz54rucnps4wqp9w0z84ejjvgmwut84xrk5u0t2 
 		
 **ETH** 0x171EA089E1FAE1ac4Be1812080aB948a2d004c94
