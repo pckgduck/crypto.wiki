@@ -1,7 +1,5 @@
 https://payeer.com/06163247
 
-https://www.bestchange.ru/?p=536283
-
 https://hiveos.farm?ref=6058
 
 https://hitbtc.com/?ref_id=5a80321092a83
